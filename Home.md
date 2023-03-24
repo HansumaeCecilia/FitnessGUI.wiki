@@ -7,4 +7,4 @@ Virtuaaliympäristön luominen vaatii PowerShell-skriptien suoritusoikeudet Visu
 `Set-ExecutePolicy -ExecutePolicy RemoteSigned` (komento tarvitsee antaa vain kerran per kone).
 
 Virtuaaliympäristö luodaan Visual Studio Coden PowerShellin terminaali-ikkunassa seuraavalla komennolla:
-`python -m venv venv` joka luo projektin hakemiston alihakemistosta.
+`python -m venv venv`, joka luo projektin hakemiston alihakemistosta, jonne tarvittavat ulkoiset kirjastot ladataan. Virtuaaliympäristö aktivoidaan luonnin jälkeen `venv\Scripts`-hakemistosta löytyvän `Activate.ps1`-skriptin avulla. Terminaalissa voi antaa Scripts-kansiossa komennon `.\Activate`, jolloin virtuaaliympäristö on aktiivinen. Tämän lisäksi kannattaa tarkistaa, mitä Python-tulkkia VS Code käyttää.
