@@ -9,6 +9,8 @@ Virtuaaliympäristön luominen vaatii PowerShell-skriptien suoritusoikeudet Visu
 Virtuaaliympäristö luodaan Visual Studio Coden PowerShellin terminaali-ikkunassa seuraavalla komennolla:
 `python -m venv venv`, joka luo projektin hakemiston alihakemistosta, jonne tarvittavat ulkoiset kirjastot ladataan. Virtuaaliympäristö aktivoidaan luonnin jälkeen `venv\Scripts`-hakemistosta löytyvän `Activate.ps1`-skriptin avulla. Terminaalissa voi antaa Scripts-kansiossa komennon `.\Activate.ps1`, jolloin virtuaaliympäristö on aktiivinen. Tämän lisäksi kannattaa tarkistaa, mitä Python-tulkkia VS Code käyttää.
 
+![Capture](https://user-images.githubusercontent.com/122267926/228071527-2e2afb80-9888-42bd-a177-44a83524bce2.PNG)
+
 ## PyQt6-kirjastojen asennus
 PyQt6 on työpöytäsovellusten luomiseen tarkoitettu kirjasto, joka hyödyntää Qt Designer-ohjelmalla piirrettyjä käyttöliittymiä.
 
