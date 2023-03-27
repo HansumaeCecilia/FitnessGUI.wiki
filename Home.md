@@ -14,4 +14,4 @@ PyQt6 on työpöytäsovellusten luomiseen tarkoitettu kirjasto, joka hyödyntä�
 
 Varsinainen kirjasto asennetaan komennolla `pip install PyQt6` ja työkalut `pip install pyqt6-tools`
 
-**Qt Designer**-ohjelma, jolla käyttöliittymä luodaan löytyy virtuaaliympäristön hakemisotosta ´Lib\site-packages\qt6_applications\Qt\bin\designer.exe`
+**Qt Designer**-ohjelma, jolla käyttöliittymä luodaan löytyy virtuaaliympäristön hakemisotosta `Lib\site-packages\qt6_applications\Qt\bin\designer.exe`
